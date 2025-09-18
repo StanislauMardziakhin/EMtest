@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EMtestovoe", "EMtestovoe\EMtestovoe.csproj", "{E2D30747-C388-405F-BA2F-7380BC1F67F1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EMtestovoe.Tests", "EMtestovoe.Tests\EMtestovoe.Tests.csproj", "{1A543BB7-BF62-4814-BC8E-7272ECCFE382}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E2D30747-C388-405F-BA2F-7380BC1F67F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E2D30747-C388-405F-BA2F-7380BC1F67F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E2D30747-C388-405F-BA2F-7380BC1F67F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E2D30747-C388-405F-BA2F-7380BC1F67F1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1A543BB7-BF62-4814-BC8E-7272ECCFE382}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A543BB7-BF62-4814-BC8E-7272ECCFE382}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A543BB7-BF62-4814-BC8E-7272ECCFE382}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A543BB7-BF62-4814-BC8E-7272ECCFE382}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

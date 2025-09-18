@@ -1,0 +1,33 @@
+# .NET Core / .NET 9.0
+**/bin/
+**/obj/
+**/*.user
+**/*.suo
+**/*.csproj.user
+
+# Global NuGet Cache (опционально)
+%USERPROFILE%\.nuget\packages\*
+
+# IDE Settings
+.vscode/
+.idea/
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Logs
+**/*.log
+
+# Temporary Files
+**/*.tmp
+**/*.temp
+
+# Build Artifacts
+**/*.dll
+**/*.exe
+**/*.pdb
+
+# Solution User Options
+**/*.sln.docstates
